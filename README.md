@@ -1,8 +1,10 @@
 # Pocket Soccer
 
-![badge](https://make.fun/badge/best-soccer-game-20261207-1600.svg)
-![rank](https://make.fun/badge/best-soccer-game-20261207-1600/Fauzii99/best-soccer-game-20261207-1600-entry/rank.svg)
-![reward](https://make.fun/badge/best-soccer-game-20261207-1600/reward.svg)
+[![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/Fauzii99/best-soccer-game-20261207-1600-entry/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/Fauzii99/best-soccer-game-20261207-1600-entry/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+
+Built for the make.fun bounty: https://make.fun/bounty/best-soccer-game-20261207-1600
 
 A complete 2D top-down soccer game, fully self-contained (no network, no libraries).
 Harbour FC (blue, you) vs Ember Rovers (red, AI) — 5v5, 2:00 match, real ball physics.
@@ -39,3 +41,5 @@ Deterministic screenshot modes (used for the entry screenshots):
 - `game/index.html` — the whole game (canvas, physics, AI, sounds)
 - `screenshots/` — 1-start, 2-play, 3-end renders of the game
 - `main.ts` — the make.fun entry program (copies game/ + screenshots/, writes dossier.json)
+
+Entry for the [best soccer game bounty](https://make.fun/bounty/best-soccer-game-20261207-1600) — original game, art, sounds, and team names; no commercial game copied.
